@@ -1,0 +1,7 @@
+// Configuración común de la app iOS.
+// En un .xcconfig "//" inicia un comentario: por eso las URL se escriben con $()
+API_BASE_URL = https:/$()/appmunicipal-api.onrender.com/
+
+// Para cambiar valores sin tocar el repositorio, copie Local.xcconfig.example como
+// Local.xcconfig (Git lo ignora).
+#include? "Local.xcconfig"

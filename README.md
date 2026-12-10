@@ -5,6 +5,7 @@ Entrega académica completa para gestionar reportes viales como tickets.
 ## Qué incluye
 
 - Aplicación Android en Kotlin y XML.
+- Aplicación iOS nativa en Swift y SwiftUI (iPhone, iOS 16+), con el mismo backend.
 - Registro ciudadano anónimo, sin cuenta ni datos personales obligatorios.
 - Google Maps con pin para seleccionar la ubicación.
 - Fotografía inicial obligatoria.
@@ -87,6 +88,14 @@ API_BASE_URL=http://10.0.2.2:8080/
 
 6. Sincronice Gradle y ejecute en un emulador API 34 con Google Play.
 
+### 3. Aplicación iOS (opcional, requiere Mac)
+
+1. Abra `ios-app/AppMunicipal.xcodeproj` en Xcode 16 o posterior.
+2. Elija un simulador de iPhone y presione Ejecutar (⌘R).
+3. Para usar otro servidor, copie `ios-app/Config/Local.xcconfig.example` como `Local.xcconfig`.
+
+Detalles en `ios-app/README.md`.
+
 ## Usuarios de demostración
 
 ### Administrador
@@ -126,6 +135,7 @@ Estas cuentas se crean automáticamente la primera vez que inicia el backend.
 ```text
 AppMunicipalSistema/
 ├── android-app/       Aplicación Android
+├── ios-app/           Aplicación iOS (SwiftUI)
 ├── backend/           API REST y base de datos
 ├── docs/              Manuales y documentación
 ├── diagramas/         Diagramas Mermaid

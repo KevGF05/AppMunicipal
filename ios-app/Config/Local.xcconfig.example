@@ -1,0 +1,8 @@
+// Copie este archivo como Local.xcconfig y descomente lo que necesite.
+
+// Identificador del equipo de Apple (Xcode > Settings > Accounts). También puede
+// elegirse en Signing & Capabilities.
+// DEVELOPMENT_TEAM = XXXXXXXXXX
+
+// Backend local para el simulador:
+// API_BASE_URL = http:/$()/localhost:8080/
